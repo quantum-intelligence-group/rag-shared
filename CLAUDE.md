@@ -177,7 +177,8 @@ A multi-language project (0 files, 0 lines) using unknown.
 ## Testing
 
 ```bash
-# TODO: Add test commands
+pip install -e . pytest
+python -m pytest   # 6 TestTimed failures in tests/test_logging.py on main (2026-12-07)
 ```
 
 ## Key conventions
